@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "judul": "FullBody Illustration",
+    "deskripsi": "One of my commissions illustrations of fullbody. if you feel intrested feel freee to visit my vgen account.",
+    "gambar": "/assets/art5.jpeg",
+    "App": ["Ibispaint X"],
+    "link": "https://vgen.co/Eve_lyinea/service/full-body-illustration-full-render/bcc5ac25-a6a8-45f5-8e3b-74203f9bf993"
+  },
+  {
+    "id": 2,
+    "judul": "PNGTuber Commission",
+    "deskripsi": "PNGTuber commission. visit my vgen link to get the service.",
+    "gambar": "/assets/art21.jpeg",
+    "App": ["Ibispaint X"],
+    "link": "https://vgen.co/Eve_lyinea/service/pngtuber-model-ready-for-rigging/c95a014f-37b7-466b-b01f-372cf6acd23b"
+  },
+  {
+    "id": 3,
+    "judul": "YCH Chibi Commission",
+    "deskripsi": "Chibi YCH Commission special valentines day but its still up until now. visit my vgen for more.",
+    "gambar": "https://placehold.co/800x450/5b21b6/ffffff?text=Project+3%0A800+x+450",
+    "tech": ["Laravel", "Tailwind CSS", "MySQL"],
+    "link": "https://github.com/riski/upzis-pnl"
+  },
+  {
+    "id": 4,
+    "judul": "Project 4",
+    "deskripsi": "Ini adalah deskripsi sementara untuk Project 3. Konten ini bersifat placeholder dan akan digantikan dengan deskripsi asli setelah proyek selesai didokumentasikan.",
+    "gambar": "https://placehold.co/800x450/4c1d95/ffffff?text=Project+4%0A800+x+450",
+    "tech": ["Laravel", "Tailwind CSS", "MySQL"],
+    "link": "https://github.com/riski/upzis-pnl"
+  }
+]
